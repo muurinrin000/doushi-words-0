@@ -42,7 +42,31 @@ const originalWords=[
     en:"flying",
     jp:"とんでいる",
     speakJp:"とんでいる"
-  }
+  },
+  {
+  image:"images/swimming.png",
+  en:"swimming",
+  jp:"およいでいる",
+  speakJp:"およいでいる"
+},
+{
+  image:"images/singing.png",
+  en:"singing",
+  jp:"うたっている",
+  speakJp:"うたっている"
+},
+{
+  image:"images/sleeping.png",
+  en:"sleeping",
+  jp:"ねむっている",
+  speakJp:"ねむっている"
+},
+{
+  image:"images/smiling.png",
+  en:"smiling",
+  jp:"ほほえんでいる",
+  speakJp:"ほほえんでいる"
+}
 ];
 const STORAGE_KEY="placeWordCardSettingsPng";let words=originalWords.slice(),currentIndex=0,autoSpeak=true;const $=id=>document.getElementById(id);
 function shuffle(a){const c=a.slice();for(let i=c.length-1;i>0;i--){const r=Math.floor(Math.random()*(i+1));[c[i],c[r]]=[c[r],c[i]]}return c}
