@@ -25,6 +25,48 @@
 <section id="settingsSheet" class="settings-sheet" aria-label="保護者向け設定"><div class="settings-head"><h2>⚙️ 保護者向け設定</h2><button id="settingsClose" class="settings-close" type="button" aria-label="設定を閉じる">×</button></div><p class="settings-description">お子さまに覚えてほしい単語を選んでください。設定内容は、このブラウザに保存されます。</p><div class="setting-actions"><button id="selectAllBtn" type="button">すべて選択</button><button id="clearAllBtn" type="button">すべて外す</button></div><div id="wordChecks" class="word-checks"></div><label class="setting-option"><input id="autoSpeakCheck" type="checkbox" checked>「つぎ」へ進んだら英語を自動再生する</label><button id="saveSettingsBtn" class="save-settings" type="button">保存してはじめる</button><div id="settingsError" class="settings-error"></div></section>
 <script>
 const originalWords=[
+    {
+  image:"images/happy.png",
+  en:"happy",
+  jp:"しあわせ",
+  speakJp:"しあわせ"
+},
+{
+  image:"images/sad.png",
+  en:"sad",
+  jp:"かなしい",
+  speakJp:"かなしい"
+},
+{
+  image:"images/angry.png",
+  en:"angry",
+  jp:"おこった",
+  speakJp:"おこった"
+},
+{
+  image:"images/hungry.png",
+  en:"hungry",
+  jp:"おなかがすいた",
+  speakJp:"おなかがすいた"
+},
+{
+  image:"images/full.png",
+  en:"full",
+  jp:"おなかがいっぱい",
+  speakJp:"おなかがいっぱい"
+},
+{
+  image:"images/sleepy.png",
+  en:"sleepy",
+  jp:"ねむい",
+  speakJp:"ねむい"
+},
+{
+  image:"images/tired.png",
+  en:"tired",
+  jp:"つかれた",
+  speakJp:"つかれた"
+},
   {
     image:"images/dancing.png",
     en:"dancing",
