@@ -108,7 +108,104 @@ const originalWords=[
   en:"smiling",
   jp:"ほほえんでいる",
   speakJp:"ほほえんでいる"
+},
+{
+  image:"images/bring.png",
+  en:"bring",
+  jp:"はこぶ",
+  speakJp:"はこぶ"
+},
+{
+  image:"images/brush.png",
+  en:"brush",
+  jp:"みがく",
+  speakJp:"みがく"
+},
+{
+  image:"images/clean.png",
+  en:"clean",
+  jp:"かたづける、そうじする",
+  speakJp:"かたづける、そうじする"
+},
+{
+  image:"images/move.png",
+  en:"move",
+  jp:"うごかす",
+  speakJp:"うごかす"
+},
+{
+  image:"images/pick_up.png",
+  en:"pick up",
+  jp:"ひろう",
+  speakJp:"ひろう"
+},
+{
+  image:"images/put_on.png",
+  en:"put on",
+  jp:"着る、みにつける",
+  speakJp:"きる、みにつける"
+},
+{
+  image:"images/show.png",
+  en:"show",
+  jp:"みせる",
+  speakJp:"みせる"
+},
+{
+  image:"images/wash.png",
+  en:"wash",
+  jp:"あらう",
+  speakJp:"あらう"
+},
+{
+  image:"images/carry.png",
+  en:"carry",
+  jp:"もちはこぶ",
+  speakJp:"もちはこぶ"
+},
+{
+  image:"images/close.png",
+  en:"close",
+  jp:"とじる、しめる",
+  speakJp:"とじる、しめる"
+},
+{
+  image:"images/give.png",
+  en:"give",
+  jp:"くれる、あげる",
+  speakJp:"くれる、あげる"
+},
+{
+  image:"images/open.png",
+  en:"open",
+  jp:"あける",
+  speakJp:"あける"
+},
+{
+  image:"images/push.png",
+  en:"push",
+  jp:"おす",
+  speakJp:"おす"
+},
+{
+  image:"images/read.png",
+  en:"read",
+  jp:"よむ",
+  speakJp:"よむ"
+},
+{
+  image:"images/take_out.png",
+  en:"take out",
+  jp:"とりだす",
+  speakJp:"とりだす"
+},
+{
+  image:"images/write.png",
+  en:"write",
+  jp:"かく",
+  speakJp:"かく"
 }
+    
 ];
 const STORAGE_KEY="placeWordCardSettingsPng";let words=originalWords.slice(),currentIndex=0,autoSpeak=true;const $=id=>document.getElementById(id);
 function shuffle(a){const c=a.slice();for(let i=c.length-1;i>0;i--){const r=Math.floor(Math.random()*(i+1));[c[i],c[r]]=[c[r],c[i]]}return c}
